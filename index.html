@@ -3,9 +3,368 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Abdi Tufa | Information Science Student & Graphics Designer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>connected...........</h1>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-custom d-flex">
+            <a class="navbar-brand" href="#">Abdi<span>Tufa</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container-custom">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-1 order-2">
+                    <h1 class="hero-title">Hi,It's Abdi </h1>
+                    <h2 class="hero-subtitle">I'm Information Science Student & Graphics Designer</h2>
+                    <p class="hero-text">
+                        I'm a passionate Information Science student at Haramaya University with expertise in graphic design. 
+                        I create visually compelling designs that communicate ideas effectively and solve real-world problems.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#portfolio" class="btn btn-primary-custom">
+                            <i class="fas fa-eye"></i> View My Work
+                        </a>
+                        <a href="#contact" class="btn btn-outline-custom">
+                            <i class="fas fa-envelope"></i> Contact Me
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-2 order-1 mb-5 mb-lg-0">
+                    <div class="profile-container">
+                        <div class="profile-frame">
+                            <img src="abdi png.png" alt="Abdi Tufa" class="profile-img" id="profileImage">
+                        </div>
+                        <div class="profile-upload-overlay" id="uploadOverlay">
+                            <div class="upload-content">
+                                <div class="upload-icon">
+                                    <i class="fas fa-camera"></i>
+                                </div>
+                                <p>Click to upload<br>your profile picture</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container-custom">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">
+                Learn more about my background, education, and what drives my passion for design and information science.
+            </p>
+            
+            <div class="about-card">
+                <p class="about-text">
+                    I am a dedicated Information Science student at Haramaya University with a strong passion for graphic design and visual communication. 
+                    My academic journey in information science has equipped me with a unique perspective on organizing, structuring, and presenting information 
+                    in visually appealing and effective ways.
+                </p>
+                <p class="about-text">
+                    As a graphic designer, I specialize in creating logos, branding materials, digital illustrations, and UI/UX designs. 
+                    I believe that good design is not just about aesthetics but also about solving problems and enhancing user experiences.
+                </p>
+                <p class="about-text">
+                    I'm constantly learning new tools and techniques to improve my skills and stay current with design trends. 
+                    My goal is to combine my knowledge of information science with my design skills to create meaningful and effective visual solutions.
+                </p>
+                
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Education</h4>
+                            <p>B.Sc. Information Science (In Progress)<br>Haramaya University</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Experience</h4>
+                            <p>3+ Years<br>Graphic Design</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Location</h4>
+                            <p>Haramaya, Ethiopia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container-custom">
+            <h2 class="section-title">My Skills</h2>
+            <p class="section-subtitle">
+                A comprehensive overview of my technical skills and design expertise.
+            </p>
+            
+            <div class="skills-container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="skill-category">
+                            <h4>Design Skills</h4>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Graphic Design</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">UI/UX Design</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Logo Design</span>
+                                    <span class="skill-percentage">92%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 92%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="skill-category">
+                            <h4>Technical Skills</h4>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Adobe Creative Suite</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Web Design</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Information Architecture</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+        <div class="container-custom">
+            <h2 class="section-title">My Portfolio</h2>
+            <p class="section-subtitle">
+                A selection of my recent design projects and creative work.
+            </p>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h4>Brand Identity Design</h4>
+                        <p>Complete brand identity design for a tech startup, including logo, color palette, and brand guidelines.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">Logo Design</span>
+                            <span class="portfolio-tag">Branding</span>
+                            <span class="portfolio-tag">Visual Identity</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h4>Mobile App UI/UX</h4>
+                        <p>User interface and experience design for a fitness tracking mobile application with focus on usability.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">UI Design</span>
+                            <span class="portfolio-tag">UX Research</span>
+                            <span class="portfolio-tag">Mobile App</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h4>University Publication Design</h4>
+                        <p>Layout and design for Haramaya University's annual research publication and academic materials.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">Print Design</span>
+                            <span class="portfolio-tag">Layout</span>
+                            <span class="portfolio-tag">Typography</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container-custom">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">
+                Interested in working together? Feel free to reach out for collaborations or just to say hello!
+            </p>
+            
+            <div class="contact-container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <form class="contact-form" id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                            <input type="text" class="form-control" placeholder="Subject" required>
+                            <textarea class="form-control" placeholder="Your Message" required></textarea>
+                            <button type="submit" class="btn btn-primary-custom">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                    <div class="col-lg-4 mt-5 mt-lg-0">
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <h4>Email</h4>
+                                    <p>contact@abditufa.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <h4>Phone</h4>
+                                    <p>+251 9XX XXX XXX</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <h4>Location</h4>
+                                    <p>Haramaya University, Ethiopia</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container-custom">
+            <div class="social-links">
+                <a href="#" class="social-link">
+                    <i class="fab fa-behance"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-dribbble"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+            <p class="copyright">
+                &copy; 2023 Abdi Tufa. All rights reserved. | Information Science Student & Graphics Designer
+            </p>
+        </div>
+    </footer>
+
+    <!-- Hidden file input -->
+    <input type="file" id="profileUpload" accept="image/*" style="display: none;">
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
